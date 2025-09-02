@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+.traffic-light-bg-container {
+    background-color: #86d2f2;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.traffic-light-heading {
+    color: #1f1d41;
+    font-family: "Roboto";
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.custom-button {
+    background-color: #1f1d41;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 15px;
+    border-width: 0;
+    border-radius: 10px;
+    height: 40px;
+    width: 65px;
+    margin-top: 44px;
+
+}
+
+.traffic-light-container {
+    background-color: #1f1d41;
+    width: 100px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 40px;
+    margin-left: 30px;
+
+}
+
+.light-container {
+    background-color: #4b5069;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    margin-left: 5px;
+}
